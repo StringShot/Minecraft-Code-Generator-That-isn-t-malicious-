@@ -1,0 +1,4 @@
+# Add public giveaway links or code lists here, one per line.
+# Example:
+# https://example.com/giveaway
+# https://discord.com/channels/1234567890
